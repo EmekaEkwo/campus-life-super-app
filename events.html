@@ -25,17 +25,19 @@
   </header>
 
   <main class="container mb-5">
-    <section class="mb-4">
-      <h2>Campus Events</h2>
+
+    <section class="mb-4 section-light">
+      <h2 class="section-title">Campus Events</h2>
       <p>
-        Here you can find a list of upcoming campus events. For the MVP,
-        this page shows static events with a simple filter interaction handled by JavaScript.
+        Here you can find a list of upcoming campus events. For this project,
+        the events are static but the filter buttons are wired up with JavaScript
+        to show and hide events by category.
       </p>
     </section>
 
     <!-- Simple category filter -->
-    <section class="mb-3">
-      <h3 class="h6">Filter by category</h3>
+    <section class="mb-3 section-accent">
+      <h3 class="h6 mb-3">Filter by category</h3>
       <div class="d-flex flex-wrap gap-2">
         <button class="btn btn-sm btn-outline-primary event-filter-btn" data-category="all">
           All
@@ -53,9 +55,9 @@
     </section>
 
     <!-- Events list -->
-    <section>
+    <section class="section-light">
       <div class="row gy-3" id="event-list">
-        <!-- Each card has a data-category JS can read -->
+        <!-- Each card has a data-category that JS can read -->
         <div class="col-md-4" data-category="sports">
           <div class="card h-100">
             <div class="card-body">
@@ -93,14 +95,14 @@
         </div>
       </div>
       <p class="text-muted small mt-2">
-        In the final version, events could be loaded from a real campus events API.
+        In a future version, events could be loaded from a real campus events API.
       </p>
     </section>
   </main>
 
   <footer class="bg-light py-3 mt-auto">
     <div class="container text-center text-muted small">
-      &copy; 2025 Campus Life Super App (MVP)
+      &copy; 2025 Campus Life Super App
     </div>
   </footer>
 

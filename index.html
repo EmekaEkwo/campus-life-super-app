@@ -29,47 +29,48 @@
 
   <!-- Main content -->
   <main class="container mb-5">
+
     <!-- Hero / Intro -->
-    <section class="row mb-4">
+    <section class="row mb-4 hero-row section-light">
       <div class="col-md-7">
-        <h2>Welcome to Campus Life</h2>
+        <h2 class="section-title">Welcome to Campus Life</h2>
         <p>
           This app pulls together events, dining info, and campus highlights into
-          one place. The MVP focuses on layout, navigation, and some early interactive pieces.
+          one place. The current version focuses on layout, navigation, and some
+          interactive pieces.
         </p>
         <p class="text-muted small">
-          (This is the MVP version, so some features are placeholders for later
-          API integrations and extra functionality.)
+          This is the MVP / final project version, so a few features are still
+          placeholders for future API integrations and more advanced functionality.
         </p>
       </div>
       <div class="col-md-5 text-center">
-        <div class="placeholder-box">
+        <div class="placeholder-box" aria-label="Campus photo placeholder">
           <span>Image Placeholder (Campus photo)</span>
         </div>
       </div>
     </section>
 
     <!-- Quick access buttons (linking to other pages) -->
-    <section class="mb-4">
-      <h3 class="h5 mb-3">Jump to a section</h3>
-      <div class="d-flex flex-wrap gap-2">
+    <section class="section-accent">
+      <h3 class="section-title">Jump to a section</h3>
+      <div class="d-flex flex-wrap gap-2 quick-links-row">
         <a href="events.html" class="btn btn-outline-primary">View Events</a>
         <a href="dining.html" class="btn btn-outline-primary">Dining Options</a>
       </div>
     </section>
 
     <!-- Announcements with API placeholder -->
-    <section class="mb-4">
+    <section class="section-light">
       <div class="d-flex justify-content-between align-items-center mb-2">
-        <h3 class="h5 mb-0">Campus Announcements (API placeholder)</h3>
-        <!-- Button triggers JS to load fake announcements -->
+        <h3 class="section-title mb-0">Campus Announcements (API placeholder)</h3>
         <button id="load-announcements-btn" class="btn btn-sm btn-primary">
           Load Announcements
         </button>
       </div>
       <p class="text-muted small">
         Eventually this section could pull real announcements from a campus API.
-        For now it uses a placeholder API to simulate loading data.
+        For now it uses a placeholder API to simulate loading dynamic content.
       </p>
 
       <ul id="announcement-list" class="list-group">
@@ -81,7 +82,7 @@
   <!-- Footer -->
   <footer class="bg-light py-3 mt-auto">
     <div class="container text-center text-muted small">
-      &copy; 2025 Campus Life Super App (MVP)
+      &copy; 2025 Campus Life Super App
     </div>
   </footer>
 
